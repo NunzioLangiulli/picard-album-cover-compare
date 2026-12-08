@@ -18,7 +18,7 @@ class CoverReviewOptions(OptionsPage):
         super().__init__(parent=parent)
         info = tomllib.loads(Path(__file__).with_name('MANIFEST.toml').read_text(encoding='utf-8'))
         layout = QVBoxLayout(self)
-        layout.addWidget(QLabel(f"Album Cover Compare {info['version']} | Author: Borunzio"))
+        layout.addWidget(QLabel(f"Album Cover Compare {info['version']} | Author: NunzioLangiulli"))
         self.controls = {}
         for key, title in [('click_to_compare', 'Open album cover comparison when clicking an artwork thumbnail'),
                            ('review_caa', 'Retrieve Cover Art Archive candidates when opening or refreshing the comparison'),

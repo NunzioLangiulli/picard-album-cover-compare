@@ -2,7 +2,7 @@
 
 Compare album covers from your music files, local folders and the Cover Art Archive in one window, then choose which image to use in MusicBrainz Picard.
 
-**Version:** 1.0.2 · **Author:** Borunzio · **License:** MIT
+**Version:** 1.0.3 · **Author:** NunzioLangiulli · **License:** MIT
 
 **Compatibility target:** MusicBrainz Picard 3.0.2
 
@@ -43,14 +43,14 @@ Once this repository is published:
 
 1. Open **Options → Plugins → Install Plugin** in Picard.
 2. Choose the repository URL installation option and paste this GitHub repository's URL.
-3. Select the **v1.0.2** release tag when choosing a reference.
+3. Select the **v1.0.3** release tag when choosing a reference.
 4. Complete installation, enable the plugin and restart Picard.
 
 Use a release tag for a versioned installation. Installing from `main` can make Picard display the branch name instead of a release version. If the release tag is missing, the repository owner must publish it first.
 
 ### From a local Git repository
 
-Choose **Local repository** in the installation dialog, select this repository's root folder, and select **v1.0.2**. Keep the `.git` directory: a folder extracted from GitHub's **Download ZIP** is not a Git repository.
+Choose **Local repository** in the installation dialog, select this repository's root folder, and select **v1.0.3**. Keep the `.git` directory: a folder extracted from GitHub's **Download ZIP** is not a Git repository.
 
 For updates, select the newer published release reference and restart Picard. Plugin settings remain associated with the same plugin identity.
 
@@ -188,6 +188,6 @@ For contributions and publication instructions, see [CONTRIBUTING.md](CONTRIBUTI
 
 ## License
 
-Copyright Borunzio. Released under the [MIT License](LICENSE).
+Copyright NunzioLangiulli. Released under the [MIT License](LICENSE).
 
 This is an independent community plugin, not an official MusicBrainz Picard component. Imported Picard components retain their upstream licensing terms.

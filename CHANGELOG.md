@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.3
+
+- Show the author as NunzioLangiulli, the GitHub account name, in the manifest, license, README and options page.
+- Add homepage and issue-tracker links to the manifest; remove completed publication steps from the contributing guide.
+- Cover comparison behavior is unchanged from 1.0.2.
+
 ## 1.0.2
 
 - Open original images in the default external viewer by double-clicking either comparison pane or a candidate row.
